@@ -14,7 +14,7 @@ A production-ready, asynchronous ETL pipeline that extracts historical and incre
 
 ## Tech Stack
 
-- **Language:** Python 3.10+
+- **Language:** Python 3.13
 - **Data Processing:** Pandas, Pandera
 - **Extraction & Orchestration:** Aiohttp, Asyncio, Tenacity
 - **Database:** SQLite
